@@ -27,6 +27,8 @@ h1 {
 p {
 	max-width: 1000px;
 	font-size: 20px;
+	margin-bottom: 3vw;
+	text-align: left;
 }
 @font-face {
 	font-family: "Caveat";
@@ -45,6 +47,8 @@ div {
 	margin-right: 20px;
 	border-radius: 25px;
 	margin: 2vw;
+	height: fit-content;
+	text-align: center;
 }
 
 div:hover {
@@ -59,4 +63,22 @@ div:hover {
 
 a {
 	color: rgb(210, 194, 194);
+	font-size: 1.5rem;
+	text-decoration: none;
+	background-color: rgb(19, 29, 37);
+	border-radius: 20px;
+	margin: 2vw;
+	padding: 0.8vw;
+}
+
+a:hover {
+	color: rgb(170, 216, 126);
+	background-color: rgb(37, 56, 72);
+}
+
+.mypage {
+	background-color: transparent;
+	padding: 0;
+	margin: 0;
+	color: rgb(170, 216, 126);
 }
